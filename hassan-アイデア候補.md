@@ -20,6 +20,8 @@
 
 > 予測市場は、今後ますます重要なイーサリアム・アプリケーションになると予想しています。2020年の選挙は始まりに過ぎず、選挙だけでなく、条件付き予測や意思決定などのアプリケーションでも、今後、予測市場への関心が高まると予想しています。予測市場が数学的に最適に機能すれば何をもたらすかという驚くべき約束は、もちろん、人間の現実の限界と衝突し続けるだろうが、時間が経つにつれて、この新しい社会技術がまさにどこで最も価値を提供できるかが、より明確になることを期待するものだ。
 
+Prediction Markets: Tales from the Election より
+
 ### 参考URL
 - [ブロックチェーンの使用例：予測市場](https://academy.binance.com/ja/articles/blockchain-use-cases-prediction-markets)
 - [東京五輪の開催確率は60％？ブロックチェーン活用の予測市場が開設](https://internet.watch.impress.co.jp/docs/column/blockchaincourse/1309326.html)
