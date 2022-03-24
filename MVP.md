@@ -2,7 +2,7 @@
 
 - MetaMask 接続
 - MetaMask 接続解除
-- 通貨を入金 (USDC or JPYC)
+- 通貨を入金 (USDC or JPYC が理想？だがテストネットの通貨で代用)
 - 購入 (市場予想)
 - 売却
 - 価格推移のグラフ
