@@ -17,4 +17,4 @@
 ## 参考サイト
 
 - [Polymarket](https://polymarket.com/)
-- [Building a portofolio](https://docs.polymarket.com/getting-started/making-a-trade)
+- [Polymarket doc](https://docs.polymarket.com/)
