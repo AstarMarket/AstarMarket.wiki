@@ -12,6 +12,10 @@
 - 購入
 - 売却
 
+### その他
+
+- UMA (オラクル)による検証
+
 ## 必要なページ
 
 - マーケット一覧 (トップ)
@@ -28,3 +32,4 @@
 
 - [Polymarket](https://polymarket.com/)
 - [Polymarket doc](https://docs.polymarket.com/)
+- [UMA](https://umaproject.org/)
