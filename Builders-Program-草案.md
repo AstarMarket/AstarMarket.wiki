@@ -31,7 +31,7 @@ back-end, front-end, devops, Rails, Nuxt.js, Next.js, etc
 
 experience in a web/app development over 5+ years.
 
-back-end, front-end, Nuxt.js, Next.js
+back-end, front-end, Nuxt.js, Next.js, etc
 
 ## Github＆Twitter
 
