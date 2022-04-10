@@ -33,9 +33,9 @@ experience in a web/app development over 5+ years.
 
 back-end, front-end, Nuxt.js, Next.js, etc
 
-## Github＆Twitter
+## GitHub ＆ Twitter
 
 - [Twitter](https://twitter.com/astar_market)
-- [Github](https://github.com/AstarMarket/AstarMarket)
+- [GitHub](https://github.com/AstarMarket/AstarMarket)
   
 We’ve completed to build MVP.
