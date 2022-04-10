@@ -25,18 +25,18 @@ We are a team of full-stack freelance engineers with over 5 years of web/app dev
 
 experience in a web/app development over 5+ years.
 
-Rails, Nuxt.js, Next.js, 
+back-end, front-end, dev-ops, Rails, Nuxt.js, Next.js, etc
 
 ### Yuki Terashima
 
 experience in a web/app development over 5+ years.
 
-Nuxt.js, Next.js
+back-end, front-end, Nuxt.js, Next.js
 
 ## Github＆Twitter
 
 - [Twitter](https://twitter.com/astar_market)
 - [Github](https://github.com/AstarMarket/AstarMarket)
 
-We are still under development. 
+We are still under development.   
 We’ve completed to build MVP.
