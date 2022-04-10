@@ -1,0 +1,42 @@
+## Overview
+
+AstarMarket.
+
+The first prediction market on Astar Network BlockChain.
+
+## Project goals
+
+From cryptocurrency price predictions to improved governance and decision-making, it will be a platform for prediction by the market.
+
+## Roadmap
+
+More practical prediction market.
+
+- Use stable coins.
+- Create a genre of DAO decision-making tools
+
+and more…
+
+## Team
+
+We are a team of full-stack freelance engineers with over 5 years of web/app development experience.
+
+### Hassan
+
+experience in a web/app development over 5+ years.
+
+Rails, Nuxt.js, Next.js, 
+
+### Yuki Terashima
+
+experience in a web/app development over 5+ years.
+
+Nuxt.js, Next.js
+
+## Github＆Twitter
+
+- [Twitter](https://twitter.com/astar_market)
+- [Github](https://github.com/AstarMarket/AstarMarket)
+
+We are still under development. 
+We’ve completed to build MVP.
