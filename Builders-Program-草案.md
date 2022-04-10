@@ -25,7 +25,7 @@ We are a team of full-stack freelance engineers with over 5 years of web/app dev
 
 experience in a web/app development over 5+ years.
 
-back-end, front-end, dev-ops, Rails, Nuxt.js, Next.js, etc
+back-end, front-end, devops, Rails, Nuxt.js, Next.js, etc
 
 ### Yuki Terashima
 
