@@ -8,11 +8,9 @@ Why we develop prediction market: https://vitalik.ca/general/2021/02/18/election
 
 ## Project goals
 
-From cryptocurrency price predictions to improved governance and decision-making, it will be a platform for prediction by the market.
+We aim to become a more practical prediction market. From cryptocurrency price predictions to improved governance and decision-making.
 
 ## Roadmap
-
-More practical prediction market.
 
 - Use stable coins.
 - Create a genre of DAO decision-making tools
