@@ -37,6 +37,5 @@ back-end, front-end, Nuxt.js, Next.js, etc
 
 - [Twitter](https://twitter.com/astar_market)
 - [Github](https://github.com/AstarMarket/AstarMarket)
-
-We are still under development.   
+  
 We’ve completed to build MVP.
