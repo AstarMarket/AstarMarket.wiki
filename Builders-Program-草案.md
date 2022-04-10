@@ -12,9 +12,9 @@ We aim to become a more practical prediction market. From cryptocurrency price p
 
 ## Roadmap
 
-- Use stable coins.
-- Create a genre of DAO decision-making tools
+- Use stable coin
 - Connect with UMA or Chainlink
+- Create a genre of DAO decision-making tools
 
 and more…
 
