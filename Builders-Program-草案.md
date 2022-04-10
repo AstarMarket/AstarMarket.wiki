@@ -14,6 +14,7 @@ We aim to become a more practical prediction market. From cryptocurrency price p
 
 - Use stable coins.
 - Create a genre of DAO decision-making tools
+- Connect with UMA or Chainlink
 
 and more…
 
