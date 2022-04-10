@@ -4,6 +4,8 @@ AstarMarket.
 
 The first prediction market on Astar Network BlockChain.
 
+Why we develop prediction market: https://vitalik.ca/general/2021/02/18/election.html
+
 ## Project goals
 
 From cryptocurrency price predictions to improved governance and decision-making, it will be a platform for prediction by the market.
