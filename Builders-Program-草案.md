@@ -14,9 +14,9 @@ From cryptocurrency price predictions to improved governance and decision-making
 
 ## Roadmap
 
-- Use stable coin
-- Connect with UMA or Chainlink
+- Answer verification by Oracle (UMA or Chainlink)
 - Withdraw function
+- Use stable coin
 - Create categories ex) Crypto currency price, DAO decision-making. etc
 
 and more…
