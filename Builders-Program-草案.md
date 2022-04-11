@@ -16,6 +16,7 @@ From cryptocurrency price predictions to improved governance and decision-making
 
 - Use stable coin
 - Connect with UMA or Chainlink
+- Withdraw function
 - Create categories ex) Crypto currency price, DAO decision-making. etc
 
 and more…
