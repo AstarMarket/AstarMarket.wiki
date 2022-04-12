@@ -33,9 +33,9 @@ back-end, front-end, devops, Rails, Nuxt.js, Next.js, etc
 
 ### Yuki Terashima
 
-experience in a web/app development over 5+ years.
+experience in a web/app development over 4+ years.
 
-back-end, front-end, Nuxt.js, Next.js, etc
+front-end, back-end, Nuxt.js, Next.js, etc
 
 ## GitHub ＆ Twitter
 
