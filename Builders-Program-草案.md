@@ -19,6 +19,7 @@ We will prepare topics ranging from future cryptocurrency price projections to i
 - Use stable coin
 - Create topics
 - Add answer options
+- Improve buying and selling experience
 
 and more…
 
