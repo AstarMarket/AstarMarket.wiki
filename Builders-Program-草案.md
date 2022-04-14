@@ -2,9 +2,12 @@
 
 AstarMarket.
 
-The first prediction market on Astar Network BlockChain.
+The first prediction market on Astar Network.
 
-Why we develop prediction market: https://vitalik.ca/general/2021/02/18/election.html
+Why we develop prediction market:
+
+- https://vitalik.ca/general/2021/02/18/election.html
+- https://twitter.com/VitalikButerin/status/1309078385369460741?s=20&t=CqsonldcWl1dY40yBwO64g
 
 ## Project goals
 
@@ -44,3 +47,5 @@ front-end, back-end, Nuxt.js, Next.js, etc
 - [GitHub](https://github.com/AstarMarket/AstarMarket)
   
 We’ve completed to build MVP.
+
+https://astarmarket.herokuapp.com/
