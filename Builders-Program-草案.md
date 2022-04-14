@@ -18,6 +18,7 @@ From cryptocurrency price predictions to improved governance and decision-making
 - Withdraw function
 - Use stable coin
 - Create categories ex) Crypto currency price, DAO decision-making. etc
+- Add options
 
 and more…
 
