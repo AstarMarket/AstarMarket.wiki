@@ -7,7 +7,7 @@ The first prediction market on Astar Network.
 Why we develop prediction market:
 
 - https://vitalik.ca/general/2021/02/18/election.html
-- https://twitter.com/VitalikButerin/status/1309078385369460741?s=20&t=CqsonldcWl1dY40yBwO64g
+- https://twitter.com/VitalikButerin/status/1309078385369460741
 
 ## Project goals
 
