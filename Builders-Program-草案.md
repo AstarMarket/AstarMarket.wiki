@@ -1,6 +1,6 @@
 ## Overview
 
-AstarMarket.
+AstarMarket - Prediction Market on Astar Network
 
 The first prediction market on Astar Network.
 
