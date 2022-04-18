@@ -4,7 +4,13 @@
 
 The first prediction market on Astar Network.
 
-Why we develop prediction market: https://vitalik.ca/general/2021/02/18/election.html
+Why are we trying to develop predict market?
+
+That's because Vitalik expects the future of predict market to be as follows.
+
+> I expect prediction markets to become an increasingly important Ethereum application in the years to come. The 2020 election was only the beginning; I expect more interest in prediction markets going forward, not just for elections but for conditional predictions, decision-making and other applications as well. The amazing promises of what prediction markets could bring if they work mathematically optimally will, of course, continue to collide with the limits of human reality, and hopefully, over time, we will get a much clearer view of exactly where this new social technology can provide the most value.
+
+https://vitalik.ca/general/2021/02/18/election.html
 
 ## Project goals
 
@@ -14,14 +20,21 @@ We will prepare topics ranging from future cryptocurrency price projections to i
 
 ## Roadmap
 
+### Milestone1: Soft Launch.
+
 - Validation of answers using Oracle (UMA or Chainlink)
 - Withdraw function
+
+### Milestone2: Adding Functionality.
+
 - Use stable coin
 - Create topics
 - Add answer options
-- Improve buying and selling experience
+- Additional buy and sale
 
-and more…
+### Milestone3:
+
+- TBD
 
 ## Team
 
@@ -39,11 +52,7 @@ experience in a web/app development over 4+ years.
 
 front-end, back-end, Nuxt.js, Next.js, etc
 
-## GitHub ＆ Twitter
+## Relevant links
 
-- [Twitter](https://twitter.com/astar_market)
+- [DApp (MVP)](https://astarmarket.herokuapp.com/)
 - [GitHub](https://github.com/AstarMarket/AstarMarket)
-  
-We’ve completed to build MVP.
-
-https://astarmarket.herokuapp.com/
